@@ -1,11 +1,8 @@
 {
   "name": "hola-railway",
   "version": "1.0.0",
-  "main": "app/index.js",
   "scripts": {
-    "start": "node app/index.js"
+    "start": "echo 'Usar netlify dev para probar localmente'"
   },
-  "dependencies": {
-    "express": "^4.18.2"
-  }
+  "dependencies": {}
 }
